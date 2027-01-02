@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://Seddikov.github.io/pocket-arxiv-digest/opds.xml</id>
   <title>Pocket arXiv</title>
-  <updated>2027-01-01T14:07:14Z</updated>
+  <updated>2027-01-02T12:44:25Z</updated>
   <author><name>Pocket arXiv</name></author>
   <link rel="self" href="https://Seddikov.github.io/pocket-arxiv-digest/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://Seddikov.github.io/pocket-arxiv-digest/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>arXiv digest 2 Jan 2027</title>
+    <id>https://Seddikov.github.io/pocket-arxiv-digest/digests/arxiv-2027-01-02.epub</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <author><name>Pocket arXiv</name></author>
+    <content type="text">25 papers</content>
+    <link rel="http://opds-spec.org/acquisition" href="https://Seddikov.github.io/pocket-arxiv-digest/digests/arxiv-2027-01-02.epub" type="application/epub+zip"/>
+  </entry>
   <entry>
     <title>arXiv digest 1 Jan 2027</title>
     <id>https://Seddikov.github.io/pocket-arxiv-digest/digests/arxiv-2027-01-01.epub</id>
